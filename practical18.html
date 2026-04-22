@@ -1,0 +1,53 @@
+<html>
+<head>
+    <title>Static Login Page(practical 18)</title>
+    <link rel="stylesheet" href="../CSS/practical18.css">
+
+       <script>
+        function validation() {
+          
+            var emailID = document.getElementById("email").value;
+            var pwd = document.getElementById("pwd").value;
+
+            if (emailID == "" || pwd == "Bhargob22") {
+                alert("Please enter in the empty field.");
+                return false; 
+            } else {
+                return true; 
+            }
+        }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <h2>Login Page</h2>
+    <p>This is the Practical solution for Practical18</p>
+    <p>Please enter your credentials to continue</p>
+
+
+    <!-- Login Form -->
+    <div class="content"><div class = "login form">
+    <form onsubmit="return validation()">
+        <fieldset>
+            <h3>Login Form</h3>
+
+            <label for="email">Email ID:</label>
+            <input type="emailID" id="email" name="emailID" placeholder="Enter your email-id" required><br><br>
+
+            <label for="pwd">Password:</label>
+            <input type="password" id="pwd" name="pwd" placeholder="Enter your password..." required><br><br>
+
+            <input type="submit" value="Login">
+            <input type="reset" value="Reset">
+       </div> </fieldset>
+    </form>
+    <!-- Registration Link -->
+    <p>Don't have an account? <a href="practical11.html">Register Here</a></p>
+     
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; Bhargob Kr Rabha</p>
+    </div>
+
+</body>
+</html>
